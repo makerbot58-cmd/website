@@ -1,0 +1,124 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyBrand - MOTS-c</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">MyBrand</a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">Menu</button>
+
+      <div class="navlinks" id="navLinks">
+        <a class="navlink" href="index.html">Home</a>
+        <a class="navlink" href="products.html">Products</a>
+        <a class="navlink" href="about.html">About</a>
+        <a class="navlink cta" href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container product-detail">
+    <div class="breadcrumb muted tiny">Home / Products / MOTS-c</div>
+
+    <section class="detail-grid">
+      <div class="detail-media">
+        <div class="detail-image" aria-hidden="true"></div>
+        <div class="detail-thumbs">
+          <button class="thumb active" type="button" aria-label="Primary view"></button>
+          <button class="thumb" type="button" aria-label="Alternate view"></button>
+          <button class="thumb" type="button" aria-label="Alternate view"></button>
+        </div>
+      </div>
+
+      <div class="detail-info">
+        <p class="eyebrow">Research peptide</p>
+        <h1 class="page-title">MOTS-c</h1>
+        <div class="detail-rating">
+          <span class="rating-label">Rating</span>
+          <span class="rating-value">4.9/5</span>
+          <span class="rating-count muted tiny">112 reviews</span>
+        </div>
+        <p class="muted">Performance peptide supplied as powder with batch documentation.</p>
+
+        <div class="detail-meta">
+          <div class="meta-item">
+            <span class="meta-title">Form</span>
+            <span class="meta-value">Powder (99% purity)</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-title">Batch tests</span>
+            <span class="meta-value">COA / HPLC / MS</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-title">Shipping</span>
+            <span class="meta-value">Cold chain on request</span>
+          </div>
+        </div>
+
+        <div class="detail-benefits">
+          <h3>Benefits</h3>
+          <div class="benefit-tags">
+            <span class="tag">Traceable lots</span>
+            <span class="tag">Documentation ready</span>
+            <span class="tag">Fast fulfillment</span>
+            <span class="tag">Bulk available</span>
+          </div>
+        </div>
+
+        <div class="detail-cta">
+          <a class="btn" href="#contact">Request COA</a>
+          <a class="btn ghost" href="products.html">Back to products</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Testing & Documentation</h2>
+      <div class="card">
+        <p class="muted">Embed your test results below (PDF, iframe, or image embed).</p>
+        <div class="embed-box">Tests embed placeholder</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">MyBrand</div>
+        <p class="muted">Questions, bulk inquiries, or partnerships - send a note below.</p>
+        <p class="muted tiny">Copyright <span id="year"></span> MyBrand</p>
+      </div>
+
+      <form class="card form" id="contactForm">
+        <div class="form-row">
+          <label>
+            Name
+            <input name="name" type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" placeholder="you@email.com" required />
+          </label>
+        </div>
+
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+        </label>
+
+        <button class="btn" type="submit">Send</button>
+        <p class="muted tiny" id="formStatus"></p>
+      </form>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,409 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyBrand - Products</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">MyBrand</a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">Menu</button>
+
+      <div class="navlinks" id="navLinks">
+        <a class="navlink" href="index.html">Home</a>
+        <a class="navlink" href="products.html">Products</a>
+        <a class="navlink" href="about.html">About</a>
+        <a class="navlink cta" href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="section products-shell">
+      <div class="products-header">
+        <div>
+          <h1 class="page-title">Products</h1>
+          <p class="muted">Browse research peptides with traceable documentation, supplied as powder at 99% purity.</p>
+        </div>
+        <div class="products-search">
+          <input type="search" id="searchInput" placeholder="Search peptides" aria-label="Search products" />
+          <button class="btn ghost" type="button">Search</button>
+        </div>
+      </div>
+
+      <div class="products-toolbar">
+        <div class="toolbar-left">
+          <span class="toolbar-label">Results: 5 peptides</span>
+          <div class="toolbar-control dropdown" data-dropdown>
+            <span>Sort by</span>
+            <button class="dropdown-toggle" type="button" aria-haspopup="listbox" aria-expanded="false" data-dropdown-toggle>
+              <span data-dropdown-label>Popularity</span>
+            </button>
+            <div class="dropdown-menu" role="listbox" data-dropdown-menu>
+              <button class="dropdown-option" type="button" role="option" data-value="popularity" aria-selected="true">Popularity</button>
+              <button class="dropdown-option" type="button" role="option" data-value="name-asc">Name A-Z</button>
+              <button class="dropdown-option" type="button" role="option" data-value="name-desc">Name Z-A</button>
+            </div>
+            <input type="hidden" id="sortSelect" value="popularity" />
+          </div>
+          <div class="toolbar-control dropdown" data-dropdown>
+            <span>View</span>
+            <button class="dropdown-toggle" type="button" aria-haspopup="listbox" aria-expanded="false" data-dropdown-toggle>
+              <span data-dropdown-label>Grid</span>
+            </button>
+            <div class="dropdown-menu" role="listbox" data-dropdown-menu>
+              <button class="dropdown-option" type="button" role="option" data-value="grid" aria-selected="true">Grid</button>
+              <button class="dropdown-option" type="button" role="option" data-value="list">List</button>
+            </div>
+            <input type="hidden" id="viewSelect" value="grid" />
+          </div>
+        </div>
+        <div class="toolbar-right">
+          <div class="toolbar-control dropdown" data-dropdown>
+            <span>Per page</span>
+            <button class="dropdown-toggle" type="button" aria-haspopup="listbox" aria-expanded="false" data-dropdown-toggle>
+              <span data-dropdown-label>12</span>
+            </button>
+            <div class="dropdown-menu" role="listbox" data-dropdown-menu>
+              <button class="dropdown-option" type="button" role="option" data-value="6">6</button>
+              <button class="dropdown-option" type="button" role="option" data-value="12" aria-selected="true">12</button>
+              <button class="dropdown-option" type="button" role="option" data-value="24">24</button>
+              <button class="dropdown-option" type="button" role="option" data-value="all">All</button>
+            </div>
+            <input type="hidden" id="perPageSelect" value="12" />
+          </div>
+          <div class="pagination">
+            <button class="page-btn" type="button" id="prevPage" aria-label="Previous page">Prev</button>
+            <span class="page-status muted tiny" id="pageStatus">Page 1 of 1</span>
+            <button class="page-btn" type="button" id="nextPage" aria-label="Next page">Next</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="products-layout">
+        <aside class="filters card">
+          <h3>Refine Results</h3>
+          <div class="filter-group">
+            <div class="filter-title">Category</div>
+            <label class="checkline"><input type="checkbox" name="category" value="cosmetic" checked /> Cosmetic</label>
+            <label class="checkline"><input type="checkbox" name="category" value="performance" checked /> Performance</label>
+            <label class="checkline"><input type="checkbox" name="category" value="nootropics" checked /> Nootropics</label>
+            <label class="checkline"><input type="checkbox" name="category" value="weight-loss" checked /> Weight loss</label>
+          </div>
+          <div class="filter-group">
+            <div class="filter-title">Batch Tests</div>
+            <label class="checkline"><input type="checkbox" name="tests" value="coa" checked /> COA Available</label>
+            <label class="checkline"><input type="checkbox" name="tests" value="hplc" checked /> HPLC</label>
+            <label class="checkline"><input type="checkbox" name="tests" value="ms" /> MS</label>
+          </div>
+        </aside>
+
+        <div class="products-grid">
+          <article class="product-card" data-name="retatrutide" data-popularity="1" data-category="weight-loss" data-tests="coa,hplc">
+            <a class="product-image" href="retatrutide.html" aria-label="Retatrutide details"></a>
+            <div class="product-body">
+              <h3>Retatrutide</h3>
+              <p class="muted">Triple-agonist research peptide with detailed handling notes.</p>
+              <div class="product-actions">
+                <span class="price-tag">Lot tested</span>
+                <a class="btn ghost" href="retatrutide.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="ghk-cu" data-popularity="3" data-category="cosmetic" data-tests="coa,hplc,ms">
+            <a class="product-image alt" href="ghk-cu.html" aria-label="GHK-Cu details"></a>
+            <div class="product-body">
+              <h3>GHK-Cu</h3>
+              <p class="muted">Copper peptide supplied with documentation and stability guidance.</p>
+              <div class="product-actions">
+                <span class="price-tag">COA ready</span>
+                <a class="btn ghost" href="ghk-cu.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="bpc-157" data-popularity="2" data-category="performance" data-tests="coa,hplc">
+            <a class="product-image violet" href="bpc-157.html" aria-label="BPC-157 details"></a>
+            <div class="product-body">
+              <h3>BPC-157</h3>
+              <p class="muted">Research-grade peptide with batch COA access.</p>
+              <div class="product-actions">
+                <span class="price-tag">In stock</span>
+                <a class="btn ghost" href="bpc-157.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="ipamorelin" data-popularity="5" data-category="nootropics" data-tests="coa,hplc">
+            <a class="product-image green" href="ipamorelin.html" aria-label="Ipamorelin details"></a>
+            <div class="product-body">
+              <h3>Ipamorelin</h3>
+              <p class="muted">Selective research peptide with storage and use guidance.</p>
+              <div class="product-actions">
+                <span class="price-tag">Lot tested</span>
+                <a class="btn ghost" href="ipamorelin.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="tb-500" data-popularity="4" data-category="performance" data-tests="coa,ms">
+            <a class="product-image amber" href="tb-500.html" aria-label="TB-500 details"></a>
+            <div class="product-body">
+              <h3>TB-500</h3>
+              <p class="muted">Thymosin beta-4 fragment supplied with documentation.</p>
+              <div class="product-actions">
+                <span class="price-tag">COA ready</span>
+                <a class="btn ghost" href="tb-500.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="semaglutide" data-popularity="6" data-category="weight-loss" data-tests="coa,hplc">
+            <a class="product-image" href="semaglutide.html" aria-label="Semaglutide details"></a>
+            <div class="product-body">
+              <h3>Semaglutide</h3>
+              <p class="muted">GLP-1 research peptide supplied with batch documentation.</p>
+              <div class="product-actions">
+                <span class="price-tag">Lot tested</span>
+                <a class="btn ghost" href="semaglutide.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="tirzepatide" data-popularity="7" data-category="weight-loss" data-tests="coa,hplc">
+            <a class="product-image alt" href="tirzepatide.html" aria-label="Tirzepatide details"></a>
+            <div class="product-body">
+              <h3>Tirzepatide</h3>
+              <p class="muted">Dual-agonist research peptide with COA access.</p>
+              <div class="product-actions">
+                <span class="price-tag">COA ready</span>
+                <a class="btn ghost" href="tirzepatide.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="cjc-1295" data-popularity="8" data-category="performance" data-tests="coa,hplc">
+            <a class="product-image violet" href="cjc-1295.html" aria-label="CJC-1295 details"></a>
+            <div class="product-body">
+              <h3>CJC-1295</h3>
+              <p class="muted">Growth hormone releasing peptide supplied as powder.</p>
+              <div class="product-actions">
+                <span class="price-tag">In stock</span>
+                <a class="btn ghost" href="cjc-1295.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="tesamorelin" data-popularity="9" data-category="performance" data-tests="coa,hplc">
+            <a class="product-image green" href="tesamorelin.html" aria-label="Tesamorelin details"></a>
+            <div class="product-body">
+              <h3>Tesamorelin</h3>
+              <p class="muted">Performance-focused research peptide with batch COA.</p>
+              <div class="product-actions">
+                <span class="price-tag">Lot tested</span>
+                <a class="btn ghost" href="tesamorelin.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="sermorelin" data-popularity="10" data-category="performance" data-tests="coa,hplc">
+            <a class="product-image amber" href="sermorelin.html" aria-label="Sermorelin details"></a>
+            <div class="product-body">
+              <h3>Sermorelin</h3>
+              <p class="muted">Growth hormone secretagogue supplied with documentation.</p>
+              <div class="product-actions">
+                <span class="price-tag">COA ready</span>
+                <a class="btn ghost" href="sermorelin.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="aod-9604" data-popularity="11" data-category="weight-loss" data-tests="coa,hplc">
+            <a class="product-image" href="aod-9604.html" aria-label="AOD-9604 details"></a>
+            <div class="product-body">
+              <h3>AOD-9604</h3>
+              <p class="muted">Research peptide supplied as powder with COA access.</p>
+              <div class="product-actions">
+                <span class="price-tag">Lot tested</span>
+                <a class="btn ghost" href="aod-9604.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="argireline" data-popularity="12" data-category="cosmetic" data-tests="coa,hplc,ms">
+            <a class="product-image alt" href="argireline.html" aria-label="Argireline details"></a>
+            <div class="product-body">
+              <h3>Argireline</h3>
+              <p class="muted">Cosmetic peptide supplied with batch documentation.</p>
+              <div class="product-actions">
+                <span class="price-tag">COA ready</span>
+                <a class="btn ghost" href="argireline.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="matrixyl" data-popularity="13" data-category="cosmetic" data-tests="coa,hplc,ms">
+            <a class="product-image violet" href="matrixyl.html" aria-label="Matrixyl details"></a>
+            <div class="product-body">
+              <h3>Matrixyl</h3>
+              <p class="muted">Cosmetic peptide supplied as powder with COA access.</p>
+              <div class="product-actions">
+                <span class="price-tag">In stock</span>
+                <a class="btn ghost" href="matrixyl.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="mk-677" data-popularity="14" data-category="performance" data-tests="coa,hplc">
+            <a class="product-image green" href="mk-677.html" aria-label="MK-677 details"></a>
+            <div class="product-body">
+              <h3>MK-677</h3>
+              <p class="muted">Performance research compound with batch documentation.</p>
+              <div class="product-actions">
+                <span class="price-tag">Lot tested</span>
+                <a class="btn ghost" href="mk-677.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="collagen-peptides" data-popularity="15" data-category="cosmetic" data-tests="coa,hplc">
+            <a class="product-image amber" href="collagen-peptides.html" aria-label="Collagen Peptides details"></a>
+            <div class="product-body">
+              <h3>Collagen Peptides</h3>
+              <p class="muted">Cosmetic-grade peptide blend supplied as powder.</p>
+              <div class="product-actions">
+                <span class="price-tag">COA ready</span>
+                <a class="btn ghost" href="collagen-peptides.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="pt-141" data-popularity="16" data-category="performance" data-tests="coa,hplc">
+            <a class="product-image" href="pt-141.html" aria-label="PT-141 details"></a>
+            <div class="product-body">
+              <h3>PT-141</h3>
+              <p class="muted">Performance peptide supplied with batch-level documentation.</p>
+              <div class="product-actions">
+                <span class="price-tag">Lot tested</span>
+                <a class="btn ghost" href="pt-141.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="epitalon" data-popularity="17" data-category="nootropics" data-tests="coa,hplc">
+            <a class="product-image alt" href="epitalon.html" aria-label="Epitalon details"></a>
+            <div class="product-body">
+              <h3>Epitalon</h3>
+              <p class="muted">Nootropic research peptide supplied as powder.</p>
+              <div class="product-actions">
+                <span class="price-tag">COA ready</span>
+                <a class="btn ghost" href="epitalon.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="thymosin-alpha-1" data-popularity="18" data-category="performance" data-tests="coa,hplc">
+            <a class="product-image violet" href="thymosin-alpha-1.html" aria-label="Thymosin Alpha-1 details"></a>
+            <div class="product-body">
+              <h3>Thymosin Alpha-1</h3>
+              <p class="muted">Performance peptide supplied with batch documentation.</p>
+              <div class="product-actions">
+                <span class="price-tag">Lot tested</span>
+                <a class="btn ghost" href="thymosin-alpha-1.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="selank" data-popularity="19" data-category="nootropics" data-tests="coa,hplc">
+            <a class="product-image green" href="selank.html" aria-label="Selank details"></a>
+            <div class="product-body">
+              <h3>Selank</h3>
+              <p class="muted">Nootropic research peptide supplied with COA access.</p>
+              <div class="product-actions">
+                <span class="price-tag">In stock</span>
+                <a class="btn ghost" href="selank.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="semax" data-popularity="20" data-category="nootropics" data-tests="coa,hplc">
+            <a class="product-image amber" href="semax.html" aria-label="Semax details"></a>
+            <div class="product-body">
+              <h3>Semax</h3>
+              <p class="muted">Nootropic research peptide supplied as powder.</p>
+              <div class="product-actions">
+                <span class="price-tag">COA ready</span>
+                <a class="btn ghost" href="semax.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="mots-c" data-popularity="21" data-category="performance" data-tests="coa,hplc">
+            <a class="product-image" href="mots-c.html" aria-label="MOTS-c details"></a>
+            <div class="product-body">
+              <h3>MOTS-c</h3>
+              <p class="muted">Performance peptide supplied with batch documentation.</p>
+              <div class="product-actions">
+                <span class="price-tag">Lot tested</span>
+                <a class="btn ghost" href="mots-c.html">View details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="dsip" data-popularity="22" data-category="nootropics" data-tests="coa,hplc">
+            <a class="product-image alt" href="dsip.html" aria-label="DSIP details"></a>
+            <div class="product-body">
+              <h3>DSIP</h3>
+              <p class="muted">Nootropic research peptide supplied as powder.</p>
+              <div class="product-actions">
+                <span class="price-tag">COA ready</span>
+                <a class="btn ghost" href="dsip.html">View details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">MyBrand</div>
+        <p class="muted">Questions, bulk inquiries, or partnerships - send a note below.</p>
+        <p class="muted tiny">Copyright <span id="year"></span> MyBrand</p>
+      </div>
+
+      <form class="card form" id="contactForm">
+        <div class="form-row">
+          <label>
+            Name
+            <input name="name" type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" placeholder="you@email.com" required />
+          </label>
+        </div>
+
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+        </label>
+
+        <button class="btn" type="submit">Send</button>
+        <p class="muted tiny" id="formStatus"></p>
+      </form>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

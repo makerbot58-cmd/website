@@ -1,0 +1,82 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyBrand - About</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">MyBrand</a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">Menu</button>
+
+      <div class="navlinks" id="navLinks">
+        <a class="navlink" href="index.html">Home</a>
+        <a class="navlink" href="products.html">Products</a>
+        <a class="navlink" href="about.html">About</a>
+        <a class="navlink cta" href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="section">
+      <h1 class="page-title">About</h1>
+      <p class="muted">Focused on clean processes, transparent documentation, and dependable fulfillment.</p>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Mission</h3>
+          <p class="muted">Enable better research with consistent, well-documented peptide supply.</p>
+        </article>
+        <article class="card">
+          <h3>Standards</h3>
+          <p class="muted">Batch testing, clear COAs, and strict handling protocols.</p>
+        </article>
+        <article class="card">
+          <h3>Shipping</h3>
+          <p class="muted">Reliable fulfillment windows with packaging built for stability.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">MyBrand</div>
+        <p class="muted">Questions, bulk inquiries, or partnerships - send a note below.</p>
+        <p class="muted tiny">Copyright <span id="year"></span> MyBrand</p>
+      </div>
+
+      <form class="card form" id="contactForm">
+        <div class="form-row">
+          <label>
+            Name
+            <input name="name" type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" placeholder="you@email.com" required />
+          </label>
+        </div>
+
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+        </label>
+
+        <button class="btn" type="submit">Send</button>
+        <p class="muted tiny" id="formStatus"></p>
+      </form>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

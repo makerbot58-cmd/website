@@ -1,0 +1,92 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyBrand - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">MyBrand</a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">Menu</button>
+
+      <div class="navlinks" id="navLinks">
+        <a class="navlink" href="index.html">Home</a>
+        <a class="navlink" href="products.html">Products</a>
+        <a class="navlink" href="about.html">About</a>
+        <a class="navlink cta" href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow">Research supply</p>
+      <h1>Premium research peptides, built for reliability.</h1>
+      <p class="muted">Clean documentation, consistent batches, and responsive support for laboratories and institutions.</p>
+      <div class="cta-row">
+        <a class="btn" href="products.html">Browse products</a>
+        <a class="btn ghost" href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Why MyBrand</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Consistency</h3>
+          <p class="muted">Tight specifications with repeatable quality.</p>
+        </article>
+        <article class="card">
+          <h3>Documentation</h3>
+          <p class="muted">COA-first processes and traceable handling.</p>
+        </article>
+        <article class="card">
+          <h3>Support</h3>
+          <p class="muted">Fast responses for labs and bulk requests.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">MyBrand</div>
+        <p class="muted">Questions, bulk inquiries, or partnerships - send a note below.</p>
+        <p class="muted tiny">Copyright <span id="year"></span> MyBrand</p>
+      </div>
+
+      <form class="card form" id="contactForm">
+        <div class="form-row">
+          <label>
+            Name
+            <input name="name" type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" placeholder="you@email.com" required />
+          </label>
+        </div>
+
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+        </label>
+
+        <button class="btn" type="submit">Send</button>
+        <p class="muted tiny" id="formStatus"></p>
+      </form>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
