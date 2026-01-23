@@ -1,6 +1,4 @@
-﻿// Replace with your Formspree endpoint to make the form real:
-// https://formspree.io/f/xxxxxx
-const FORMSPREE_URL = "https://formspree.io/f/meeajkyo";
+﻿const CONTACT_URL = "/api/contact";
 
 // year
 const yearEl = document.getElementById("year");
@@ -232,25 +230,26 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
     e.preventDefault();
     if (form.querySelector('input[name="_gotcha"]')?.value) return;
 
-    if (FORMSPREE_URL.includes("REPLACE_ME")) {
-      statusEl.textContent = "Set FORMSPREE_URL to your Formspree endpoint.";
-      return;
-    }
+    const formData = new FormData(form);
+    const payload = Object.fromEntries(formData.entries());
 
     statusEl.textContent = "Sending...";
 
     try {
-      const res = await fetch(FORMSPREE_URL, {
+      const res = await fetch(CONTACT_URL, {
         method: "POST",
-        headers: { Accept: "application/json" },
-        body: new FormData(form),
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: JSON.stringify(payload),
       });
 
       if (!res.ok) throw new Error("failed");
       form.reset();
       statusEl.textContent = "Sent. We will get back to you soon.";
     } catch {
-      statusEl.textContent = "Could not send. Check FORMSPREE_URL and try again.";
+      statusEl.textContent = "Could not send. Try again in a moment.";
     }
   });
 })();
