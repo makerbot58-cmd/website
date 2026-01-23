@@ -1,0 +1,17 @@
+{
+  "name": "mybrand-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MyBrand marketing site with a custom backend.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node data/seed.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.19.2"
+  }
+}
